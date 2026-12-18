@@ -1,0 +1,9 @@
+streamlit
+sqlalchemy 
+langchain 
+langchain-community 
+langchain-core 
+langchain-groq 
+python-dotenv
+mysql-connector-python
+langchain-classic
